@@ -1,0 +1,25 @@
+
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Meghla</title>
+<style>
+body{margin:0;font-family:Arial;background:linear-gradient(135deg,#ff4b91,#6a5cff);overflow:hidden}
+.card{max-width:420px;margin:7vh auto;background:rgba(255,255,255,.14);backdrop-filter:blur(12px);padding:24px;border-radius:22px;color:#fff;text-align:center;box-shadow:0 0 30px rgba(0,0,0,.3)}
+img{width:220px;height:220px;border-radius:50%;object-fit:cover;border:5px solid #fff}
+h1{font-size:40px}button{padding:14px 28px;border:none;border-radius:40px;background:#fff;color:#ff2d7a;font-weight:bold}
+.balloon{position:absolute;bottom:-120px;width:40px;height:55px;border-radius:50%;animation:up 10s linear infinite}
+@keyframes up{to{transform:translateY(-120vh)}}
+</style></head><body>
+<div class="card">
+<img src="1000097860.jpg" alt="Meghla">
+<h1>🎂 Happy Birthday Meghla 💖</h1>
+<p>Dear Cousin,<br>May Allah bless you with happiness, success and endless smiles. Stay happy always! 🌸</p>
+<button onclick="alert('Happy Birthday Meghla! 🎉')">Open Surprise 🎁</button>
+</div>
+<script>
+for(let i=0;i<20;i++){let b=document.createElement('div');b.className='balloon';
+b.style.left=Math.random()*100+'%';
+b.style.background='hsl('+Math.random()*360+',90%,65%)';
+b.style.animationDuration=(6+Math.random()*6)+'s';
+document.body.appendChild(b);}
+</script></body></html>
